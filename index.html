@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oratória Descomplicada — Fale com Clareza, Confiança e Autoridade | Rafael Telini</title>
+  <meta name="description" content="Descubra como vencer o medo de falar em público, superar a timidez e se comunicar com clareza, confiança e autoridade com o e-book Oratória Descomplicada, de Rafael Telini." />
+
+  <!-- Google Fonts: Anton (Impacto da Capa), Plus Jakarta Sans (UI & Subtítulos) e Lora (Editorial & Citações) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night: {
+              950: '#06142E',
+              900: '#0B2149',
+              800: '#122E5C',
+              700: '#1A3F7A',
+            },
+            brand: {
+              orange: '#FF6B00',
+              orangeHover: '#E55A00',
+              gold: '#E6A952',
+              goldDark: '#C88A36',
+            },
+            editorial: {
+              cream: '#FAF8F5',
+              sand: '#F2EFE9',
+              border: '#E2DDD5',
+              ink: '#141B29',
+              muted: '#4A5568',
+            }
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Lora', 'serif'],
+          },
+          boxShadow: {
+            'book': '20px 25px 50px -12px rgba(0, 0, 0, 0.75), -4px 0 12px rgba(255, 255, 255, 0.08)',
+            'glow-orange': '0 10px 30px -5px rgba(255, 107, 0, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #06142E;
+      color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    /* Iluminação de Palco (Auditorium Spotlight) */
+    .stage-spotlight {
+      background:
+        radial-gradient(circle at 72% 28%, rgba(230, 169, 82, 0.16) 0%, rgba(26, 63, 122, 0.25) 35%, rgba(6, 20, 46, 0) 70%),
+        radial-gradient(circle at 20% 80%, rgba(255, 107, 0, 0.08) 0%, rgba(6, 20, 46, 0) 50%),
+        linear-gradient(180deg, #06142E 0%, #0B2149 100%);
+    }
+
+    .stage-beam {
+      background: conic-gradient(from 165deg at 50% -10%, transparent 0deg, rgba(230, 169, 82, 0.12) 15deg, rgba(255, 255, 255, 0.04) 25deg, transparent 40deg);
+      pointer-events: none;
+    }
+
+    /* Textura sutil de papel editorial */
+    .paper-texture {
+      background-image: radial-gradient(rgba(20, 27, 41, 0.035) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Mockup 3D do E-book */
+    .book-wrapper {
+      perspective: 1400px;
+    }
+
+    .book-3d {
+      position: relative;
+      transform-style: preserve-3d;
+      transform: rotateY(-18deg) rotateX(4deg);
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .book-wrapper:hover .book-3d {
+      transform: rotateY(-8deg) rotateX(2deg) translateY(-6px);
+    }
+
+    .book-spine {
+      position: absolute;
+      top: 2px;
+      bottom: 2px;
+      left: -26px;
+      width: 28px;
+      background: linear-gradient(90deg, #040D1F 0%, #122E5C 65%, #06142E 100%);
+      transform: rotateY(-90deg);
+      transform-origin: right center;
+      border-radius: 4px 0 0 4px;
+    }
+
+    .book-pages {
+      position: absolute;
+      top: 6px;
+      bottom: 6px;
+      right: -12px;
+      width: 14px;
+      background: repeating-linear-gradient(
+        90deg,
+        #FAF8F5 0px,
+        #FAF8F5 2px,
+        #E2DDD5 2px,
+        #E2DDD5 3px
+      );
+      transform: rotateY(90deg);
+      transform-origin: left center;
+      border-radius: 0 3px 3px 0;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #06142E;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1A3F7A;
+      border-radius: 5px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF6B00;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- =========================================================
+       1. NAVBAR FIXA MINIMALISTA (SEM PREÇO)
+  ========================================================= -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-night-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo Tipográfico -->
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-night-700 to-night-950 border border-white/15 flex items-center justify-center shadow-inner group-hover:border-brand-orange/60 transition">
+          <svg class="w-5 h-5 text-brand-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+            <line x1="12" x2="12" y1="19" y2="22"/>
+          </svg>
+        </div>
+        <div class="leading-none">
+          <span class="font-display text-xl sm:text-2xl tracking-wide text-white uppercase">ORATÓRIA</span>
+          <span class="font-display text-xl sm:text-2xl tracking-wide text-brand-orange uppercase ml-1">DESCOMPLICADA</span>
+        </div>
+      </a>
+
+      <!-- Links de Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-white/80">
+        <a href="#identificacao" class="hover:text-brand-orange transition">Para Quem É</a>
+        <a href="#pilares" class="hover:text-brand-orange transition">Os 5 Pilares</a>
+        <a href="#capitulos" class="hover:text-brand-orange transition">Os 8 Capítulos</a>
+        <a href="#metodo-30-dias" class="hover:text-brand-orange transition">Método 30 Dias</a>
+        <a href="#autor" class="hover:text-brand-orange transition">Sobre o Autor</a>
+      </nav>
+
+      <!-- Ações Navbar -->
+      <div class="flex items-center gap-3">
+        <a href="#oferta" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm tracking-wide shadow-glow-orange transition transform hover:-translate-y-0.5">
+          Garantir E-book
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-night-900 border-b border-white/10 px-6 py-5 space-y-3">
+      <a href="#identificacao" class="block py-2 text-white/85 hover:text-brand-orange font-medium">Para Quem É</a>
+      <a href="#pilares" class="block py-2 text-white/85 hover:text-brand-orange font-medium">Os 5 Pilares</a>
+      <a href="#capitulos" class="block py-2 text-white/85 hover:text-brand-orange font-medium">Os 8 Capítulos</a>
+      <a href="#metodo-30-dias" class="block py-2 text-white/85 hover:text-brand-orange font-medium">Método 30 Dias</a>
+      <a href="#autor" class="block py-2 text-white/85 hover:text-brand-orange font-medium">Sobre o Autor</a>
+      <div class="pt-2">
+        <a href="#oferta" class="block w-full text-center py-3 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold transition">
+          Garantir E-book
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION (SEM PREÇO)
+  ========================================================= -->
+  <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 stage-spotlight overflow-hidden">
+    <div class="absolute inset-0 stage-beam"></div>
+
+    <!-- Divisor ondulado de transição para o papel editorial -->
+    <svg class="absolute bottom-0 left-0 right-0 w-full h-24 text-editorial-cream pointer-events-none" viewBox="0 0 1440 96" fill="none" preserveAspectRatio="none">
+      <path d="M0 96L1440 96L1440 32C1180 88 920 0 720 36C520 72 260 12 0 48L0 96Z" fill="currentColor"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Coluna Esquerda: Copy Editorial & CTA -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-night-800/80 border border-brand-gold/30 text-brand-gold text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+            Guia Prático para uma Comunicação Segura, Clara e Autêntica
+          </div>
+
+          <h1 class="font-display uppercase tracking-tight leading-[0.94] mb-4">
+            <span class="block text-6xl sm:text-7xl lg:text-[5.5rem] text-white drop-shadow-md">
+              ORATÓRIA
+            </span>
+            <span class="block text-5xl sm:text-6xl lg:text-[4.6rem] text-brand-orange mt-1">
+              DESCOMPLICADA
+            </span>
+          </h1>
+
+          <p class="font-serif italic text-xl sm:text-2xl text-brand-gold mb-6">
+            Fale com Clareza, Confiança e Autoridade.
+          </p>
+
+          <p class="text-base sm:text-lg text-white/85 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+            Falar bem não é um dom restrito a poucos — é uma habilidade que pode ser aprendida e aprimorada por qualquer pessoa. Descubra como vencer o medo, superar a timidez e transformar boas ideias em mensagens que conectam no trabalho, nos estudos e na vida pessoal.
+          </p>
+
+          <!-- Os 4 Pilares da Folha de Rosto -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-3 text-xs font-bold tracking-[0.2em] text-white/75 uppercase mb-9">
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">IDEIAS</span>
+            <span class="text-brand-orange">•</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">PALAVRAS</span>
+            <span class="text-brand-orange">•</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">PESSOAS</span>
+            <span class="text-brand-orange">•</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">MUDANÇAS</span>
+          </div>
+
+          <!-- Botões CTA sem preço -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#oferta" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-base tracking-wide uppercase shadow-glow-orange transition transform hover:-translate-y-1 flex items-center justify-center gap-3">
+              <span>Começar Minha Transformação</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+            </a>
+            <a href="#capitulos" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-base transition flex items-center justify-center gap-2">
+              <span>Conhecer o Conteúdo</span>
+            </a>
+          </div>
+
+          <!-- Destaques do Conteúdo -->
+          <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-white/75">
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+              <span>8 Capítulos Práticos</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>Desafio Método 30 Dias</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Caderno de Exercícios</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Mockup 3D Realista da Capa do Livro -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+          <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-brand-gold/20 blur-3xl pointer-events-none"></div>
+
+          <div class="book-wrapper relative z-10 py-4">
+            <div class="book-3d w-[270px] sm:w-[315px] h-[390px] sm:h-[455px] rounded-r-xl rounded-l-sm shadow-book border border-white/15 bg-gradient-to-b from-[#081A3A] via-[#06142E] to-[#030A18] flex flex-col justify-between p-6 sm:p-7 relative overflow-hidden">
+              <div class="book-spine"></div>
+              <div class="book-pages"></div>
+
+              <div class="absolute -top-16 left-1/2 -translate-x-1/2 w-64 h-64 rounded-full bg-blue-400/15 blur-2xl pointer-events-none"></div>
+
+              <div class="relative z-10 flex items-center justify-between text-[11px] tracking-[0.2em] uppercase text-white/60 font-semibold">
+                <span>RAFAEL TELINI</span>
+                <span class="px-2 py-0.5 rounded bg-white/10 text-brand-gold text-[10px]">E-BOOK</span>
+              </div>
+
+              <!-- Microfone Vintage Estilizado em SVG -->
+              <div class="relative z-10 my-auto flex items-center justify-center">
+                <svg class="w-36 h-44 sm:w-44 sm:h-52 drop-shadow-[0_10px_25px_rgba(0,0,0,0.85)]" viewBox="0 0 180 220" fill="none">
+                  <defs>
+                    <linearGradient id="micBody" x1="45" y1="20" x2="135" y2="160" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#4B648A"/>
+                      <stop offset="35%" stop-color="#1A3258"/>
+                      <stop offset="70%" stop-color="#0A1730"/>
+                      <stop offset="100%" stop-color="#2B446B"/>
+                    </linearGradient>
+                    <linearGradient id="micHighlight" x1="60" y1="15" x2="120" y2="15" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#93B4E0" stop-opacity="0.1"/>
+                      <stop offset="50%" stop-color="#DCE8FA" stop-opacity="0.75"/>
+                      <stop offset="100%" stop-color="#93B4E0" stop-opacity="0.1"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="90" cy="80" rx="58" ry="68" fill="#1E427A" fill-opacity="0.35"/>
+                  <rect x="54" y="24" width="72" height="114" rx="36" fill="url(#micBody)" stroke="#6382B0" stroke-width="1.5"/>
+                  <path d="M66 36C74 27 106 27 114 36" stroke="url(#micHighlight)" stroke-width="3" stroke-linecap="round"/>
+                  <g stroke="#050D1D" stroke-width="4" stroke-linecap="round">
+                    <line x1="56" y1="48" x2="82" y2="48"/>
+                    <line x1="98" y1="48" x2="124" y2="48"/>
+                    <line x1="55" y1="62" x2="82" y2="62"/>
+                    <line x1="98" y1="62" x2="125" y2="62"/>
+                    <line x1="55" y1="76" x2="82" y2="76"/>
+                    <line x1="98" y1="76" x2="125" y2="76"/>
+                    <line x1="55" y1="90" x2="82" y2="90"/>
+                    <line x1="98" y1="90" x2="125" y2="90"/>
+                    <line x1="57" y1="104" x2="82" y2="104"/>
+                    <line x1="98" y1="104" x2="123" y2="104"/>
+                  </g>
+                  <rect x="85" y="34" width="10" height="86" rx="4" fill="#2A456E" stroke="#6E8FC0" stroke-width="0.8"/>
+                  <path d="M44 92V106C44 131.4 64.6 152 90 152C115.4 152 136 131.4 136 106V92" stroke="#4D6B99" stroke-width="5" stroke-linecap="round"/>
+                  <rect x="82" y="152" width="16" height="34" rx="3" fill="#162A4A" stroke="#5372A1" stroke-width="1"/>
+                  <path d="M62 186H118L124 202H56L62 186Z" fill="#0E1D36" stroke="#4A6896" stroke-width="1"/>
+                </svg>
+              </div>
+
+              <!-- Tipografia da Capa -->
+              <div class="relative z-10 text-center pt-2 bg-gradient-to-t from-[#030A18] via-[#030A18]/90 to-transparent -mx-6 -mb-7 px-5 pb-6">
+                <div class="font-display text-[2.65rem] sm:text-[3.1rem] leading-[0.9] text-white tracking-tight uppercase">
+                  ORATÓRIA
+                </div>
+                <div class="font-display text-[1.85rem] sm:text-[2.15rem] leading-[0.95] text-brand-orange tracking-tight uppercase mt-0.5">
+                  DESCOMPLICADA
+                </div>
+                <p class="text-[10.5px] sm:text-xs text-white/90 font-medium mt-2 tracking-wide">
+                  Fale com Clareza, Confiança e Autoridade.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selo Flutuante dos 4 Pilares -->
+          <div class="animate-float relative z-20 -mt-5 sm:-mt-6 bg-editorial-cream text-editorial-ink px-5 py-3 rounded-2xl shadow-xl border border-editorial-border flex items-center gap-3 max-w-xs">
+            <div class="w-10 h-10 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center shrink-0 font-extrabold text-sm">
+              30D
+            </div>
+            <div class="text-xs leading-snug">
+              <span class="font-extrabold text-night-950 block">4 Pilares: Ideias • Palavras</span>
+              <span class="text-editorial-muted">Pessoas • Mudanças + Método 30 Dias</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. SEÇÃO DE IDENTIFICAÇÃO / A DOR (PAPEL EDITORIAL #FAF8F5)
+  ========================================================= -->
+  <section id="identificacao" class="py-20 lg:py-28 bg-editorial-cream text-editorial-ink paper-texture">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+        <span class="inline-block text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange mb-3">
+          Capítulos 2, 3 e 4 • Diagnóstico Real
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl uppercase text-night-950 tracking-tight mb-5">
+          Você já sentiu isso antes de falar?
+        </h2>
+        <p class="text-base sm:text-lg text-editorial-muted leading-relaxed">
+          Falar em público não precisa ser marcado pelo medo. Muitas pessoas sentem reações físicas e emocionais intensas diante de uma plateia, reunião ou apresentação. <strong class="text-night-950">Sentir nervosismo não significa que você não esteja preparado.</strong>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16 reveal">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm hover:shadow-md hover:border-brand-orange/40 transition group">
+          <div class="w-12 h-12 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center mb-5 group-hover:bg-brand-orange group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-night-950 mb-2">Coração acelerado e frio na barriga</h3>
+          <p class="text-sm text-editorial-muted leading-relaxed">
+            A resposta natural do organismo diante da exposição social, acompanhada de tremores, suor nas mãos e sensação de boca seca antes mesmo de dizer a primeira palavra.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm hover:shadow-md hover:border-brand-orange/40 transition group">
+          <div class="w-12 h-12 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center mb-5 group-hover:bg-brand-orange group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-night-950 mb-2">Mente em branco e medo de esquecer</h3>
+          <p class="text-sm text-editorial-muted leading-relaxed">
+            A dificuldade de concentração e o receio de esquecer o roteiro ou travar no meio de uma explicação importante no trabalho, na faculdade ou na igreja.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm hover:shadow-md hover:border-brand-orange/40 transition group">
+          <div class="w-12 h-12 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center mb-5 group-hover:bg-brand-orange group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-night-950 mb-2">Prisioneiro da opinião dos outros</h3>
+          <p class="text-sm text-editorial-muted leading-relaxed">
+            A vergonha e o medo de ser julgado ou criticado que fazem você se calar e deixar passar oportunidades valiosas de compartilhar suas ideias.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm hover:shadow-md hover:border-brand-orange/40 transition group">
+          <div class="w-12 h-12 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center mb-5 group-hover:bg-brand-orange group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-night-950 mb-2">Perfeccionismo excessivo</h3>
+          <p class="text-sm text-editorial-muted leading-relaxed">
+            A crença irrealista de que você precisa falar sem nenhuma pausa ou erro. Essa cobrança gera uma pressão desnecessária que trava sua naturalidade.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm hover:shadow-md hover:border-brand-orange/40 transition group">
+          <div class="w-12 h-12 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center mb-5 group-hover:bg-brand-orange group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-night-950 mb-2">Timidez ao iniciar conversas</h3>
+          <p class="text-sm text-editorial-muted leading-relaxed">
+            Desconforto em situações de exposição social e insegurança ao expressar seu ponto de vista, mesmo quando você domina profundamente o assunto.
+          </p>
+        </div>
+
+        <!-- Card 6: Bloco Editorial -->
+        <div class="bg-night-950 text-white rounded-2xl p-7 border border-night-700 shadow-lg flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute -right-8 -bottom-8 w-36 h-36 rounded-full bg-brand-orange/20 blur-2xl"></div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">A Boa Notícia</span>
+            <h3 class="font-serif italic text-2xl text-white mt-2 mb-3">
+              “Sua voz tem valor. Aprenda a utilizá-la.”
+            </h3>
+            <p class="text-sm text-white/80 leading-relaxed">
+              Ser tímido não significa ser incapaz de se comunicar. Muitas pessoas que hoje são excelentes comunicadoras começaram exatamente onde você está.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/10 text-xs font-bold text-brand-orange uppercase tracking-wider">
+            Prefácio & Apresentação • Oratória Descomplicada
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. OS 5 PILARES & FRAMEWORKS PRÁTICOS (AREIA EDITORIAL #F2EFE9)
+  ========================================================= -->
+  <section id="pilares" class="py-20 lg:py-28 bg-editorial-sand text-editorial-ink border-y border-editorial-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-6 reveal">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange mb-3">
+            Apresentação & Capítulo 5
+          </span>
+          <h2 class="font-display text-3xl sm:text-5xl uppercase text-night-950 tracking-tight">
+            Mais do que falar, conectar.
+          </h2>
+        </div>
+        <p class="font-serif italic text-lg text-editorial-muted max-w-md">
+          “Autoridade na comunicação não significa falar mais alto ou usar palavras difíceis, mas transmitir ideias com verdade e estrutura.”
+        </p>
+      </div>
+
+      <!-- Os 5 Princípios Fundamentais -->
+      <div class="mb-16 reveal">
+        <h3 class="text-sm font-extrabold uppercase tracking-widest text-night-800 mb-6 flex items-center gap-3">
+          <span class="w-8 h-0.5 bg-brand-orange"></span>
+          Os 5 Princípios Fundamentais da Clareza e Autoridade
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <div class="bg-editorial-cream rounded-2xl p-6 border border-editorial-border hover:border-night-950 transition">
+            <span class="font-display text-3xl text-brand-orange block mb-3">01</span>
+            <h4 class="text-lg font-extrabold text-night-950 mb-2">Clareza</h4>
+            <p class="text-sm text-editorial-muted leading-relaxed">
+              Explique suas ideias de maneira compreensível. Uma frase simples e clara é mais poderosa que um discurso complicado.
+            </p>
+          </div>
+
+          <div class="bg-editorial-cream rounded-2xl p-6 border border-editorial-border hover:border-night-950 transition">
+            <span class="font-display text-3xl text-brand-orange block mb-3">02</span>
+            <h4 class="text-lg font-extrabold text-night-950 mb-2">Objetividade</h4>
+            <p class="text-sm text-editorial-muted leading-relaxed">
+              Evite informações desnecessárias que dispersam a atenção e mantenha o foco no centro da sua mensagem.
+            </p>
+          </div>
+
+          <div class="bg-editorial-cream rounded-2xl p-6 border border-editorial-border hover:border-night-950 transition">
+            <span class="font-display text-3xl text-brand-orange block mb-3">03</span>
+            <h4 class="text-lg font-extrabold text-night-950 mb-2">Organização</h4>
+            <p class="text-sm text-editorial-muted leading-relaxed">
+              Apresente suas ideias em uma sequência lógica com início, desenvolvimento e conclusão bem definidos.
+            </p>
+          </div>
+
+          <div class="bg-editorial-cream rounded-2xl p-6 border border-editorial-border hover:border-night-950 transition">
+            <span class="font-display text-3xl text-brand-orange block mb-3">04</span>
+            <h4 class="text-lg font-extrabold text-night-950 mb-2">Naturalidade</h4>
+            <p class="text-sm text-editorial-muted leading-relaxed">
+              Fale de maneira autêntica, respeitando sua própria identidade, ritmo e linguagem corporal sem tentar imitar ninguém.
+            </p>
+          </div>
+
+          <div class="bg-editorial-cream rounded-2xl p-6 border border-editorial-border hover:border-night-950 transition">
+            <span class="font-display text-3xl text-brand-orange block mb-3">05</span>
+            <h4 class="text-lg font-extrabold text-night-950 mb-2">Respeito</h4>
+            <p class="text-sm text-editorial-muted leading-relaxed">
+              Considere as pessoas que estão ouvindo. Saber ouvir também é parte essencial da verdadeira comunicação.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frameworks Práticos: Roteiro 6 Passos + Storytelling + Improviso 3 Etapas -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 reveal">
+        <!-- Roteiro em 6 Passos -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-night-950 text-white text-xs font-bold uppercase tracking-wider">Capítulo 2</span>
+            <span class="text-xs font-bold text-brand-goldDark">Estrutura de Fala</span>
+          </div>
+          <h4 class="text-xl font-extrabold text-night-950 mb-3">Roteiro em 6 Passos</h4>
+          <p class="text-sm text-editorial-muted mb-5">
+            Você não precisa decorar cada palavra, mas conhecer o caminho que sua apresentação seguirá:
+          </p>
+          <ol class="space-y-2.5 text-sm font-medium text-night-950">
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">1</span> Saudação inicial</li>
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">2</span> Apresentação do assunto</li>
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">3</span> Desenvolvimento das ideias</li>
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">4</span> Exemplos e histórias</li>
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">5</span> Conclusão</li>
+            <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-brand-orange/15 text-brand-orange font-bold text-xs flex items-center justify-center">6</span> Mensagem final</li>
+          </ol>
+        </div>
+
+        <!-- O Poder das Histórias -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-night-950 text-white text-xs font-bold uppercase tracking-wider">Capítulo 6</span>
+            <span class="text-xs font-bold text-brand-goldDark">Conexão & Retenção</span>
+          </div>
+          <h4 class="text-xl font-extrabold text-night-950 mb-3">O Poder das Histórias</h4>
+          <p class="text-sm text-editorial-muted mb-5">
+            Uma boa história não precisa ser extraordinária; precisa transmitir algo significativo em 4 movimentos:
+          </p>
+          <div class="space-y-3">
+            <div class="p-3 rounded-xl bg-editorial-cream border border-editorial-border">
+              <span class="text-xs font-extrabold text-brand-orange uppercase">1. Situação</span>
+              <p class="text-xs text-editorial-muted mt-0.5">Contextualize o cenário real para aproximar o ouvinte.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-editorial-cream border border-editorial-border">
+              <span class="text-xs font-extrabold text-brand-orange uppercase">2. Desafio</span>
+              <p class="text-xs text-editorial-muted mt-0.5">Apresente o obstáculo ou insegurança enfrentada.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-editorial-cream border border-editorial-border">
+              <span class="text-xs font-extrabold text-brand-orange uppercase">3. Aprendizado</span>
+              <p class="text-xs text-editorial-muted mt-0.5">Mostre o que mudou a partir da prática e decisão.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-editorial-cream border border-editorial-border">
+              <span class="text-xs font-extrabold text-brand-orange uppercase">4. Mensagem Principal</span>
+              <p class="text-xs text-editorial-muted mt-0.5">Conecte a experiência ao ensino central da fala.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Improviso em 3 Etapas -->
+        <div class="bg-white rounded-2xl p-7 border border-editorial-border shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-night-950 text-white text-xs font-bold uppercase tracking-wider">Capítulo 7</span>
+            <span class="text-xs font-bold text-brand-goldDark">Respostas Rápidas</span>
+          </div>
+          <h4 class="text-xl font-extrabold text-night-950 mb-3">Improviso em 3 Etapas</h4>
+          <p class="text-sm text-editorial-muted mb-5">
+            Improvisar não é falar sem pensar, mas organizar ideias com calma diante do inesperado:
+          </p>
+          <div class="space-y-4">
+            <div class="flex gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-night-950 text-brand-gold font-display text-lg flex items-center justify-center shrink-0">1</div>
+              <div>
+                <h5 class="text-sm font-extrabold text-night-950">Identifique o assunto</h5>
+                <p class="text-xs text-editorial-muted mt-0.5">Ouça atentamente e compreenda o que realmente precisa responder.</p>
+              </div>
+            </div>
+            <div class="flex gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-night-950 text-brand-gold font-display text-lg flex items-center justify-center shrink-0">2</div>
+              <div>
+                <h5 class="text-sm font-extrabold text-night-950">Organize o pensamento</h5>
+                <p class="text-xs text-editorial-muted mt-0.5">Use uma pequena pausa estratégica e escolha 2 ou 3 pontos-chave.</p>
+              </div>
+            </div>
+            <div class="flex gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-night-950 text-brand-gold font-display text-lg flex items-center justify-center shrink-0">3</div>
+              <div>
+                <h5 class="text-sm font-extrabold text-night-950">Desenvolva a resposta</h5>
+                <p class="text-xs text-editorial-muted mt-0.5">Explique cada ponto com clareza — e lembre-se: dizer “não sei, mas posso pesquisar” demonstra honestidade.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. SUMÁRIO INTERATIVO — OS 8 CAPÍTULOS + BÔNUS (#06142E)
+  ========================================================= -->
+  <section id="capitulos" class="py-20 lg:py-28 bg-night-950 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+        <span class="inline-block text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange mb-3">
+          Por Dentro do E-book
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl uppercase text-white tracking-tight mb-4">
+          Explore Todo o Conteúdo da Obra
+        </h2>
+        <p class="text-base sm:text-lg text-white/75">
+          Uma jornada completa dividida em Prefácio, 8 Capítulos práticos, Caderno de Exercícios, Autoavaliação Final e Referências Bibliográficas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+        <!-- Lista dos Capítulos -->
+        <div class="lg:col-span-5 space-y-2.5" id="chapter-tabs"></div>
+
+        <!-- Painel de Detalhes -->
+        <div class="lg:col-span-7 bg-night-900/90 border border-white/15 rounded-3xl p-7 sm:p-10 shadow-2xl sticky top-28" id="chapter-detail-panel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. O MÉTODO 30 DIAS + AUTOAVALIAÇÃO INTERATIVA (#FAF8F5)
+  ========================================================= -->
+  <section id="metodo-30-dias" class="py-20 lg:py-28 bg-editorial-cream text-editorial-ink paper-texture">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+        <span class="inline-block text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange mb-3">
+          Capítulo 8 • Cronograma de Evolução Contínua
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl uppercase text-night-950 tracking-tight mb-4">
+          O Método 30 Dias
+        </h2>
+        <p class="text-base sm:text-lg text-editorial-muted leading-relaxed">
+          Uma mudança consistente depende de prática, acompanhamento e paciência. Navegue pelas 4 semanas de treinamento prático propostas no livro:
+        </p>
+      </div>
+
+      <!-- Abas Interativas das 4 Semanas -->
+      <div class="bg-white rounded-3xl border border-editorial-border shadow-lg p-6 sm:p-10 mb-16 reveal">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8" id="week-buttons">
+          <button type="button" data-week="0" class="week-btn active text-left p-4 rounded-2xl border-2 border-brand-orange bg-night-950 text-white transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-gold block">Semana 1</span>
+            <span class="font-extrabold text-sm sm:text-base">Dias 1 a 7</span>
+          </button>
+          <button type="button" data-week="1" class="week-btn text-left p-4 rounded-2xl border-2 border-editorial-border bg-editorial-cream text-night-950 hover:border-brand-orange/50 transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-orange block">Semana 2</span>
+            <span class="font-extrabold text-sm sm:text-base">Dias 8 a 14</span>
+          </button>
+          <button type="button" data-week="2" class="week-btn text-left p-4 rounded-2xl border-2 border-editorial-border bg-editorial-cream text-night-950 hover:border-brand-orange/50 transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-orange block">Semana 3</span>
+            <span class="font-extrabold text-sm sm:text-base">Dias 15 a 21</span>
+          </button>
+          <button type="button" data-week="3" class="week-btn text-left p-4 rounded-2xl border-2 border-editorial-border bg-editorial-cream text-night-950 hover:border-brand-orange/50 transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-orange block">Semana 4</span>
+            <span class="font-extrabold text-sm sm:text-base">Dias 22 a 30</span>
+          </button>
+        </div>
+
+        <div id="week-content" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"></div>
+      </div>
+
+      <!-- Autoavaliação Interativa -->
+      <div class="bg-night-950 text-white rounded-3xl p-7 sm:p-12 border border-night-700 shadow-2xl reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+          <div class="lg:col-span-7">
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold text-xs font-bold uppercase tracking-wider mb-3">
+              Experimente Agora • Autoavaliação Final do E-book
+            </span>
+            <h3 class="font-display text-2xl sm:text-4xl uppercase text-white mb-3">
+              Autoavaliação Rápida de Oratória
+            </h3>
+            <p class="text-sm sm:text-base text-white/75 mb-6">
+              Marque sinceramente os pontos que você já domina hoje e veja como o livro vai guiar seus próximos passos:
+            </p>
+
+            <div class="space-y-3" id="self-assessment-list">
+              <label class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-brand-orange/50 cursor-pointer transition">
+                <input type="checkbox" class="assessment-check w-5 h-5 accent-brand-orange rounded cursor-pointer" />
+                <span class="text-sm sm:text-base text-white/90">Consigo organizar minhas ideias antes de falar?</span>
+              </label>
+              <label class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-brand-orange/50 cursor-pointer transition">
+                <input type="checkbox" class="assessment-check w-5 h-5 accent-brand-orange rounded cursor-pointer" />
+                <span class="text-sm sm:text-base text-white/90">Tenho facilidade para iniciar uma conversa com segurança?</span>
+              </label>
+              <label class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-brand-orange/50 cursor-pointer transition">
+                <input type="checkbox" class="assessment-check w-5 h-5 accent-brand-orange rounded cursor-pointer" />
+                <span class="text-sm sm:text-base text-white/90">Consigo apresentar um assunto com começo, meio e fim?</span>
+              </label>
+              <label class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-brand-orange/50 cursor-pointer transition">
+                <input type="checkbox" class="assessment-check w-5 h-5 accent-brand-orange rounded cursor-pointer" />
+                <span class="text-sm sm:text-base text-white/90">Sei lidar com o nervosismo sem travar diante do público?</span>
+              </label>
+              <label class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-brand-orange/50 cursor-pointer transition">
+                <input type="checkbox" class="assessment-check w-5 h-5 accent-brand-orange rounded cursor-pointer" />
+                <span class="text-sm sm:text-base text-white/90">Consigo reconhecer meus avanços sem exigir perfeição?</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-night-900 rounded-2xl p-6 sm:p-8 border border-white/15 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">Seu Diagnóstico</span>
+                <span id="assessment-score" class="text-sm font-extrabold text-brand-orange">0 de 5 marcados</span>
+              </div>
+              <div class="w-full h-2.5 bg-night-950 rounded-full overflow-hidden mb-5">
+                <div id="assessment-bar" class="h-full bg-gradient-to-r from-brand-orange to-brand-gold transition-all duration-500" style="width: 0%"></div>
+              </div>
+
+              <p id="assessment-feedback" class="text-sm text-white/85 leading-relaxed mb-6">
+                Você está no ponto ideal para começar! O e-book foi estruturado passo a passo para transformar insegurança em clareza prática.
+              </p>
+
+              <div class="p-4 rounded-xl bg-night-950/90 border-l-4 border-brand-orange">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-brand-gold block mb-1">Frase para Destaque</span>
+                <p id="assessment-quote" class="font-serif italic text-sm text-white/95">
+                  “Não espere estar completamente preparado para começar. Comece e prepare-se durante o caminho.”
+                </p>
+              </div>
+            </div>
+
+            <a href="#oferta" class="mt-6 block w-full py-3.5 px-5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm text-center uppercase tracking-wide transition shadow-glow-orange">
+              Conhecer Condição de Acesso
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. CARROSSEL DAS 15 FRASES PARA DESTAQUE (#0B2149)
+  ========================================================= -->
+  <section class="py-20 lg:py-24 bg-night-900 text-white border-y border-white/10 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
+      <span class="inline-block text-xs font-extrabold tracking-[0.22em] uppercase text-brand-gold mb-4">
+        15 Frases para Destaque do Livro
+      </span>
+
+      <div class="w-14 h-14 rounded-2xl bg-brand-orange/15 text-brand-orange flex items-center justify-center mx-auto mb-6">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+        </svg>
+      </div>
+
+      <blockquote class="min-h-[120px] sm:min-h-[100px] flex items-center justify-center">
+        <p id="carousel-quote-text" class="font-serif italic text-2xl sm:text-3xl lg:text-4xl text-white leading-snug max-w-4xl transition-opacity duration-300">
+          “A comunicação não começa quando você abre a boca, mas quando decide que sua mensagem merece ser compartilhada.”
+        </p>
+      </blockquote>
+
+      <div class="mt-4 text-sm font-semibold text-brand-gold" id="carousel-quote-meta">
+        Frase #01 de 15 • Rafael Telini
+      </div>
+
+      <div class="mt-8 flex items-center justify-center gap-4">
+        <button type="button" id="prev-quote" aria-label="Frase anterior" class="p-3 rounded-xl bg-white/5 hover:bg-brand-orange border border-white/15 text-white transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="flex items-center gap-1.5" id="quote-dots"></div>
+        <button type="button" id="next-quote" aria-label="Próxima frase" class="p-3 rounded-xl bg-white/5 hover:bg-brand-orange border border-white/15 text-white transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. SOBRE O AUTOR — RAFAEL TELINI (#FAF8F5)
+  ========================================================= -->
+  <section id="autor" class="py-20 lg:py-28 bg-editorial-cream text-editorial-ink paper-texture">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+
+        <div class="lg:col-span-5">
+          <div class="bg-night-950 text-white rounded-3xl p-8 sm:p-10 border border-night-700 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-gold/15 rounded-full blur-2xl"></div>
+
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-orange to-brand-goldDark flex items-center justify-center font-display text-3xl text-white shadow-lg">
+                RT
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-gold block">Sobre o Autor</span>
+                <h3 class="text-2xl font-extrabold text-white">Rafael Telini</h3>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-white/85 leading-relaxed mb-6">
+              Autor e entusiasta da comunicação, da escrita, do desenvolvimento pessoal, da teologia e do marketing. Por meio de seus projetos e escritos, busca compartilhar conhecimentos, incentivar o aprendizado e inspirar pessoas a desenvolverem suas habilidades.
+            </p>
+
+            <!-- Dedicatória -->
+            <div class="p-5 rounded-2xl bg-night-900 border border-white/10 mb-6">
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-brand-orange block mb-1.5">Dedicatória do Livro</span>
+              <p class="font-serif italic text-sm text-white/90 leading-relaxed">
+                “A todos que desejam encontrar sua voz e compartilhar suas ideias, mesmo quando a insegurança aparece.”
+              </p>
+            </div>
+
+            <!-- Contatos Oficiais -->
+            <div class="space-y-2.5 text-sm">
+              <a href="https://wa.me/5535999397369?text=Ol%C3%A1%20Rafael!%20Vim%20pelo%20site%20do%20e-book%20Orat%C3%B3ria%20Descomplicada." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-brand-orange/20 border border-white/10 transition">
+                <span class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                </span>
+                <div>
+                  <span class="text-xs text-white/60 block">WhatsApp Oficial</span>
+                  <span class="font-bold text-white">(35) 99939-7369</span>
+                </div>
+              </a>
+
+              <a href="mailto:telinirafael8@gmail.com" class="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-brand-orange/20 border border-white/10 transition">
+                <span class="w-8 h-8 rounded-lg bg-brand-gold/20 text-brand-gold flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </span>
+                <div>
+                  <span class="text-xs text-white/60 block">E-mail do Autor</span>
+                  <span class="font-bold text-white">telinirafael8@gmail.com</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <span class="inline-block text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange mb-3">
+            Capítulo 1 • Quando o Medo Encontrou a Coragem
+          </span>
+          <h2 class="font-display text-3xl sm:text-5xl uppercase text-night-950 tracking-tight mb-6">
+            “O medo não pode decidir por mim. Eu preciso aprender a enfrentá-lo.”
+          </h2>
+
+          <div class="space-y-4 text-base text-editorial-muted leading-relaxed">
+            <p>
+              Entre os anos de <strong class="text-night-950">2019 e 2023</strong>, Rafael Telini começou a receber diversos convites para participar de apresentações e ocupar espaços diante de outras pessoas — inclusive o desejo profundo de pregar a Palavra de Deus e falar em apresentações na escola.
+            </p>
+            <p>
+              Havia, porém, um grande obstáculo: <strong class="text-night-950">o medo</strong>. Suor frio, insegurança ao ter todos os olhares voltados para si e críticas que tentavam diminuir sua confiança faziam parte do caminho.
+            </p>
+            <p>
+              Em vez de recuar, Rafael decidiu aceitar o desafio. Compreendeu que não poderia permitir que a opinião de outras pessoas determinasse até onde conseguiria chegar — e transformou esse processo real de aprendizado, prática e superação no guia <strong class="text-night-950">Oratória Descomplicada</strong>.
+            </p>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-editorial-border">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-night-800 block mb-3">
+              Baseado em estudos e referências de comunicação e comportamento:
+            </span>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold text-editorial-muted">
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-editorial-border">Chris Anderson (TED Talks)</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-editorial-border">Dale Carnegie</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-editorial-border">Daniel Goleman</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-editorial-border">Daniel Kahneman</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white border border-editorial-border">Marshall B. Rosenberg</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       9. SEÇÃO DE OFERTA / CHECKOUT OFICIAL HOTMART (R$ 9,90)
+  ========================================================= -->
+  <section id="oferta" class="py-20 lg:py-28 stage-spotlight relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
+
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-brand-orange/20 border border-brand-orange/40 text-brand-orange text-xs font-extrabold uppercase tracking-widest mb-4">
+          Acesso Imediato • Edição Digital Completa
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl uppercase text-white tracking-tight">
+          Sua Voz Merece Ser Ouvida. Comece Hoje.
+        </h2>
+      </div>
+
+      <div class="bg-editorial-cream text-editorial-ink rounded-3xl shadow-2xl border-2 border-brand-gold/50 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+
+          <!-- Entregáveis -->
+          <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12">
+            <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-brand-orange mb-2">
+              <span>Pacote Completo</span>
+              <span>•</span>
+              <span>Formato PDF Digital</span>
+            </div>
+            <h3 class="font-display text-3xl sm:text-4xl uppercase text-night-950 mb-3">
+              E-book Oratória Descomplicada
+            </h3>
+            <p class="text-sm text-editorial-muted mb-7">
+              Tudo o que você precisa para organizar seus pensamentos, vencer a timidez e falar com clareza, confiança e autoridade em qualquer ambiente.
+            </p>
+
+            <ul class="space-y-3.5 text-sm sm:text-base font-medium text-night-950">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>Livro Digital Completo:</strong> Prefácio, Apresentação, 8 Capítulos Práticos e Considerações Finais.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>Desafio Método 30 Dias:</strong> Cronograma guiado semana a semana para evolução constante.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>Caderno de Exercícios Práticos:</strong> Perguntas reflexivas e desafios de ação para cada capítulo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>Checklist de Autoavaliação Final:</strong> Ferramenta para medir sua evolução e traçar metas.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>15 Frases para Destaque + Referências Bibliográficas:</strong> Curadoria de grandes autores.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-600/15 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5 font-bold">✓</span>
+                <span><strong>Leitura Multiplataforma:</strong> Leia no celular, tablet, computador ou imprima seus exercícios.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coluna Direita: Preço Revelado Apenas Aqui + Link Oficial Hotmart -->
+          <div class="lg:col-span-5 bg-editorial-sand border-t lg:border-t-0 lg:border-l border-editorial-border p-8 sm:p-10 flex flex-col justify-between text-center">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-night-950 text-brand-gold text-xs font-bold uppercase tracking-wider mb-4">
+                Condição Especial de Lançamento
+              </span>
+
+              <div class="text-sm text-editorial-muted line-through">
+                De R$ 67,00 por apenas
+              </div>
+              <div class="my-2 flex items-baseline justify-center gap-1 text-night-950">
+                <span class="text-xl font-bold">R$</span>
+                <span class="font-display text-6xl sm:text-7xl tracking-tight">9,90</span>
+              </div>
+              <div class="text-xs font-semibold text-editorial-muted mb-7">
+                à vista por R$ 9,90 ou em 2x de R$ 5,19 no cartão • Acesso Imediato
+              </div>
+
+              <a href="https://pay.hotmart.com/Y108962826U?checkoutMode=10" target="_blank" rel="noopener noreferrer" class="block w-full py-4 px-6 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-base uppercase tracking-wide shadow-glow-orange transition transform hover:-translate-y-1">
+                Garantir Meu E-book Agora
+              </a>
+
+              <a href="https://wa.me/5535999397369?text=Ol%C3%A1%20Rafael!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20e-book%20Orat%C3%B3ria%20Descomplicada." target="_blank" rel="noopener noreferrer" class="mt-3 w-full py-3 px-5 rounded-xl bg-white hover:bg-night-950 hover:text-white border border-editorial-border text-night-950 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+                <span>Tirar Dúvidas no WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-editorial-border flex items-center gap-3 text-left">
+              <div class="w-11 h-11 rounded-xl bg-night-950 text-brand-gold flex items-center justify-center shrink-0 font-display text-xl">
+                7D
+              </div>
+              <div class="text-xs text-editorial-muted leading-snug">
+                <strong class="text-night-950 block">Garantia Incondicional de 7 Dias</strong>
+                Leia os primeiros capítulos e faça os exercícios. Se não sentir evolução, devolvemos 100% do valor.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       10. FAQ & RODAPÉ OFICIAL
+  ========================================================= -->
+  <section class="py-20 bg-editorial-cream text-editorial-ink border-t border-editorial-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center mb-12">
+        <span class="text-xs font-extrabold tracking-[0.2em] uppercase text-brand-orange block mb-2">Dúvidas Frequentes</span>
+        <h2 class="font-display text-3xl sm:text-4xl uppercase text-night-950">Perguntas & Respostas</h2>
+      </div>
+
+      <div class="space-y-4" id="faq-container">
+        <div class="bg-white rounded-2xl border border-editorial-border overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-night-950 hover:text-brand-orange transition">
+            <span>Sou muito tímido e nunca falei em público. Esse e-book serve para mim?</span>
+            <span class="faq-icon text-xl font-bold text-brand-orange">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-5 text-sm text-editorial-muted leading-relaxed">
+            Sim! O livro foi escrito exatamente para quem enfrenta timidez, vergonha ou medo de ser julgado. Como destaca o Capítulo 2, ser tímido não significa ser incapaz de se comunicar — e o método conduz você de forma gradual, começando em ambientes seguros até apresentações maiores.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-editorial-border overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-night-950 hover:text-brand-orange transition">
+            <span>O Método 30 Dias promete eliminar 100% do medo?</span>
+            <span class="faq-icon text-xl font-bold text-brand-orange">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-5 text-sm text-editorial-muted leading-relaxed">
+            Com total transparência, o Desafio dos 30 Dias é uma jornada prática de treinamento e evolução contínua, não uma promessa mágica de eliminar todo o nervosismo. O objetivo é que você aprenda a dominar suas reações, organizar suas ideias e agir mesmo quando a insegurança aparecer.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-editorial-border overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-night-950 hover:text-brand-orange transition">
+            <span>Em quais situações posso aplicar os ensinamentos do livro?</span>
+            <span class="faq-icon text-xl font-bold text-brand-orange">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-5 text-sm text-editorial-muted leading-relaxed">
+            As técnicas de roteiro, clareza, storytelling e improviso aplicam-se a reuniões de trabalho, entrevistas de emprego, apresentações acadêmicas na escola ou faculdade, pregações e lideranças na igreja, gravação de vídeos e conversas do dia a dia.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-editorial-border overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-bold text-night-950 hover:text-brand-orange transition">
+            <span>Como recebo o e-book após a compra na Hotmart?</span>
+            <span class="faq-icon text-xl font-bold text-brand-orange">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-5 text-sm text-editorial-muted leading-relaxed">
+            Assim que o pagamento for confirmado na Hotmart, você recebe acesso imediato no seu e-mail ao arquivo digital completo em PDF para ler no celular, tablet, computador ou imprimir os exercícios práticos quando desejar.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ OFICIAL -->
+  <footer class="bg-night-950 text-white border-t border-white/10 py-14 pb-28 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-10 border-b border-white/10">
+        <div class="text-center md:text-left">
+          <div class="font-display text-2xl tracking-wide uppercase">
+            <span class="text-white">ORATÓRIA</span>
+            <span class="text-brand-orange ml-1">DESCOMPLICADA</span>
+          </div>
+          <p class="font-serif italic text-sm text-brand-gold mt-1">
+            Fale com Clareza, Confiança e Autoridade.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 text-xs font-bold tracking-[0.2em] text-white/60 uppercase">
+          <span>IDEIAS</span>
+          <span class="text-brand-orange">•</span>
+          <span>PALAVRAS</span>
+          <span class="text-brand-orange">•</span>
+          <span>PESSOAS</span>
+          <span class="text-brand-orange">•</span>
+          <span>MUDANÇAS</span>
+        </div>
+
+        <div class="text-center md:text-right text-sm text-white/75 space-y-1">
+          <div>WhatsApp: <a href="https://wa.me/5535999397369" target="_blank" rel="noopener noreferrer" class="text-white hover:text-brand-orange font-semibold">(35) 99939-7369</a></div>
+          <div>E-mail: <a href="mailto:telinirafael8@gmail.com" class="text-white hover:text-brand-orange font-semibold">telinirafael8@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <p>© Rafael Telini. Todos os direitos reservados. Reprodução somente com autorização do autor.</p>
+        <a href="#inicio" class="text-white/70 hover:text-brand-orange font-semibold transition">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FIXA MOBILE (SEM PREÇO NO INÍCIO; REVELA R$ 9,90 + HOTMART AO CHEGAR NA SEÇÃO #OFERTA) -->
+  <div id="mobile-sticky-bar" class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-night-950/95 backdrop-blur-md border-t border-white/15 px-4 py-3 flex items-center justify-between gap-3 shadow-2xl">
+    <div id="sticky-bar-info">
+      <span class="text-[10px] uppercase tracking-wider text-brand-gold font-bold block">Guia Digital Oficial</span>
+      <span class="font-display text-lg text-white tracking-wide uppercase">Oratória Descomplicada</span>
+    </div>
+    <a id="sticky-bar-cta" href="#oferta" class="px-5 py-3 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-xs uppercase tracking-wider shadow-glow-orange shrink-0">
+      Garantir E-book →
+    </a>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: INTERATIVIDADE COMPLETA E LIMPA
+  ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Menu Mobile
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // 2. Controle da Barra Fixa Mobile (Revela o preço R$ 9,90 apenas quando o usuário chega na seção #oferta)
+      const offerSection = document.getElementById('oferta');
+      const stickyBarInfo = document.getElementById('sticky-bar-info');
+      const stickyBarCta = document.getElementById('sticky-bar-cta');
+
+      if (offerSection && stickyBarInfo && stickyBarCta) {
+        const offerObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              stickyBarInfo.innerHTML = `
+                <span class="text-[10px] uppercase tracking-wider text-brand-gold font-bold block">E-book Completo</span>
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-display text-2xl text-white">R$ 9,90</span>
+                  <span class="text-[11px] text-white/60">à vista</span>
+                </div>
+              `;
+              stickyBarCta.href = 'https://pay.hotmart.com/Y108962826U?checkoutMode=10';
+              stickyBarCta.target = '_blank';
+              stickyBarCta.rel = 'noopener noreferrer';
+              stickyBarCta.textContent = 'Comprar Agora →';
+            } else if (window.scrollY < offerSection.offsetTop) {
+              stickyBarInfo.innerHTML = `
+                <span class="text-[10px] uppercase tracking-wider text-brand-gold font-bold block">Guia Digital Oficial</span>
+                <span class="font-display text-lg text-white tracking-wide uppercase">Oratória Descomplicada</span>
+              `;
+              stickyBarCta.href = '#oferta';
+              stickyBarCta.removeAttribute('target');
+              stickyBarCta.removeAttribute('rel');
+              stickyBarCta.textContent = 'Garantir E-book →';
+            }
+          });
+        }, { threshold: 0.15 });
+
+        offerObserver.observe(offerSection);
+      }
+
+      // 3. Dados dos Capítulos Completos do E-book
+      const chaptersData = [
+        {
+          badge: 'Prefácio & Apresentação',
+          title: 'Mais do que falar, conectar',
+          subtitle: 'A sua voz tem valor',
+          summary: 'Comunicar bem não é um talento reservado a poucas pessoas, mas uma habilidade que pode ser desenvolvida com aprendizado, prática e disposição. Neste início, você descobre como transformar o medo em conexão real.',
+          highlights: [
+            'Por que falar bem é uma habilidade treinável e não um dom exclusivo',
+            'Como usar sua voz para gerar conexões no trabalho, estudos e vida pessoal',
+            'A importância de começar antes mesmo de sentir-se 100% pronto'
+          ],
+          exercise: 'Reflexão inicial: reconhecer o valor da própria história e mensagem.'
+        },
+        {
+          badge: 'Capítulo 1',
+          title: 'Minha História: Quando o Medo Encontrou a Coragem',
+          subtitle: 'A trajetória real de Rafael Telini (2019–2023)',
+          summary: 'Antes de apresentar técnicas, o autor compartilha sua própria caminhada enfrentando o suor frio, o medo do palco, apresentações escolares, o chamado para pregar e críticas que tentaram limitar sua confiança.',
+          highlights: [
+            'Como lidar com críticas e comentários que tentam diminuir sua confiança',
+            'Por que a opinião dos outros não deve determinar até onde você chega',
+            'A decisão que muda tudo: “O medo não pode decidir por mim”'
+          ],
+          exercise: 'Desafio Prático: Grave um áudio de 1 minuto contando um acontecimento da sua vida.'
+        },
+        {
+          badge: 'Capítulo 2',
+          title: 'Entendendo a Timidez',
+          subtitle: '5 passos práticos para desenvolver confiança',
+          summary: 'Compreenda os sinais da timidez e descubra por que ser tímido não significa ser incapaz. Aprenda cinco estratégias práticas para ganhar segurança progressiva ao falar.',
+          highlights: [
+            '1. Não tenha medo de errar (o público busca clareza, não perfeição)',
+            '2. Prepare um roteiro em 6 etapas (sem precisar decorar cada palavra)',
+            '3. Linguagem corporal alinhada à mensagem + Gravação de treinos + Prática gradual'
+          ],
+          exercise: 'Desafio Prático: Inicie uma conversa e participe com atenção e naturalidade.'
+        },
+        {
+          badge: 'Capítulo 3',
+          title: 'Vergonha: Como Deixar de Ser Prisioneiro da Opinião dos Outros',
+          subtitle: 'Libertando sua voz do julgamento',
+          summary: 'A vergonha faz você deixar passar oportunidades importantes. Aprenda a diferenciar críticas construtivas da necessidade impossível de agradar a todos.',
+          highlights: [
+            'Como identificar a raiz do medo de ser julgado ou ridicularizado',
+            'Desenvolvendo a autocompaixão: trate a si mesmo como incentivaria um amigo',
+            'A importância de ambientes saudáveis e orientação profissional quando necessário'
+          ],
+          exercise: 'Desafio Prático: Compartilhe uma ideia em uma conversa sem exigir perfeição.'
+        },
+        {
+          badge: 'Capítulo 4',
+          title: 'Por Que Temos Medo de Falar em Público?',
+          subtitle: 'Compreendendo os gatilhos físicos e emocionais',
+          summary: 'Entenda por que o organismo reage com coração acelerado, suor nas mãos, boca seca e frio na barriga — e como superar os três principais fatores por trás desse bloqueio.',
+          highlights: [
+            'Experiências da infância e como ressignificar situações constrangedoras',
+            'Como vencer o perfeccionismo excessivo que paralisa sua expressão',
+            'Cuidados com fluência, articulação e produção da voz'
+          ],
+          exercise: 'Desafio Prático: Fale durante 2 minutos sobre um assunto que você conhece bem.'
+        },
+        {
+          badge: 'Capítulo 5',
+          title: 'Como Falar com Clareza e Autoridade',
+          subtitle: 'Os 5 princípios fundamentais da comunicação eficaz',
+          summary: 'Autoridade não significa falar mais alto ou usar palavras difíceis, mas demonstrar conhecimento, organização, respeito e segurança naquilo que você comunica.',
+          highlights: [
+            'Os 5 Pilares: Clareza, Objetividade, Organização, Naturalidade e Respeito',
+            'Por que uma frase simples bem transmitida supera discursos complexos',
+            'Como alinhar postura e tom de voz para reforçar sua autoridade'
+          ],
+          exercise: 'Desafio Prático: Explique um assunto em até 2 minutos com começo, meio e fim.'
+        },
+        {
+          badge: 'Capítulo 6',
+          title: 'O Poder das Histórias',
+          subtitle: 'Storytelling para aproximar e engajar o público',
+          summary: 'Descubra como transformar conceitos abstratos em histórias concretas que despertam interesse, geram identificação e tornam sua mensagem memorável.',
+          highlights: [
+            'A diferença entre afirmar uma ideia e ilustrá-la com uma história real',
+            'Os 4 elementos essenciais: Situação, Desafio, Aprendizado e Mensagem Principal',
+            'Como contar experiências simples com alto significado'
+          ],
+          exercise: 'Desafio Prático: Conte uma experiência pessoal em até 3 minutos.'
+        },
+        {
+          badge: 'Capítulo 7',
+          title: 'Como Improvisar sem Perder a Segurança',
+          subtitle: 'A técnica em 3 etapas para perguntas inesperadas',
+          summary: 'Improvisar não é falar sem pensar, mas saber organizar o raciocínio rapidamente diante de imprevistos ou perguntas difíceis sem entrar em pânico.',
+          highlights: [
+            'Etapa 1: Identifique o assunto ouvindo com atenção',
+            'Etapa 2: Organize o pensamento em 2 ou 3 pontos-chave usando uma pausa estratégica',
+            'Etapa 3: Desenvolva a resposta com clareza e honestidade'
+          ],
+          exercise: 'Desafio Prático: Escolha um tema aleatório e fale por 1 minuto sem roteiro.'
+        },
+        {
+          badge: 'Capítulo 8 & Bônus',
+          title: 'O Método 30 Dias + Caderno de Exercícios & Autoavaliação',
+          subtitle: 'Plano prático de evolução contínua',
+          summary: 'Um cronograma completo de 30 dias dividido em 4 semanas progressivas, acompanhado de perguntas reflexivas para cada capítulo, autoavaliação final e 15 frases para destaque.',
+          highlights: [
+            'Semana 1 (Dias 1–7): Despertando a comunicação e gravando treinos curtos',
+            'Semana 2 (Dias 8–14): Desenvolvendo clareza, pausas e histórias de 2 minutos',
+            'Semanas 3 e 4 (Dias 15–30): Construindo confiança e apresentando para grupos'
+          ],
+          exercise: 'Desafio Final: Comprometa-se com a rotina de 30 dias e compare sua evolução.'
+        }
+      ];
+
+      const chapterTabsContainer = document.getElementById('chapter-tabs');
+      const chapterDetailPanel = document.getElementById('chapter-detail-panel');
+      let activeChapterIndex = 0;
+
+      function renderChapterTabs() {
+        if (!chapterTabsContainer) return;
+        chapterTabsContainer.innerHTML = chaptersData.map((ch, idx) => {
+          const isActive = idx === activeChapterIndex;
+          return `
+            <button type="button" data-idx="${idx}" class="chapter-tab w-full text-left px-5 py-4 rounded-2xl border transition flex items-center justify-between gap-3 ${
+              isActive
+                ? 'bg-night-800 border-brand-orange text-white shadow-lg'
+                : 'bg-night-900/50 border-white/10 text-white/75 hover:bg-night-900 hover:text-white'
+            }">
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider block ${isActive ? 'text-brand-orange' : 'text-brand-gold/80'}">${ch.badge}</span>
+                <span class="font-bold text-sm sm:text-base line-clamp-1">${ch.title}</span>
+              </div>
+              <span class="text-lg font-bold ${isActive ? 'text-brand-orange' : 'text-white/40'}">→</span>
+            </button>
+          `;
+        }).join('');
+
+        chapterTabsContainer.querySelectorAll('.chapter-tab').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeChapterIndex = Number(btn.dataset.idx);
+            renderChapterTabs();
+            renderChapterDetail();
+          });
+        });
+      }
+
+      function renderChapterDetail() {
+        if (!chapterDetailPanel) return;
+        const ch = chaptersData[activeChapterIndex];
+        chapterDetailPanel.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="px-3.5 py-1 rounded-full bg-brand-orange text-white text-xs font-extrabold uppercase tracking-wider">
+              ${ch.badge}
+            </span>
+            <span class="text-xs font-semibold text-brand-gold">${ch.subtitle}</span>
+          </div>
+          <h3 class="font-display text-2xl sm:text-4xl uppercase text-white tracking-tight mb-4">
+            ${ch.title}
+          </h3>
+          <p class="text-sm sm:text-base text-white/80 leading-relaxed mb-6">
+            ${ch.summary}
+          </p>
+          <div class="space-y-3 mb-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-brand-gold block">O que você vai dominar:</span>
+            ${ch.highlights.map(item => `
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-night-950/70 border border-white/10">
+                <span class="text-brand-orange font-bold mt-0.5">✦</span>
+                <span class="text-sm text-white/90">${item}</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="p-4 rounded-2xl bg-brand-gold/10 border border-brand-gold/30 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-brand-gold text-night-950 flex items-center justify-center font-extrabold text-sm shrink-0">✎</span>
+            <p class="text-xs sm:text-sm text-brand-gold font-medium">${ch.exercise}</p>
+          </div>
+        `;
+      }
+
+      renderChapterTabs();
+      renderChapterDetail();
+
+      // 4. Seletor Interativo das 4 Semanas do Método 30 Dias
+      const weeksData = [
+        {
+          period: 'Dias 1 a 7',
+          title: 'Despertando a Comunicação',
+          goal: 'Quebrar a inércia inicial, ouvir a própria voz e começar a organizar pensamentos em um ambiente seguro.',
+          tasks: [
+            'Leia um texto em voz alta todos os dias para treinar dicção e ritmo',
+            'Grave uma apresentação curta em vídeo ou áudio',
+            'Escolha um assunto que você já domina profundamente',
+            'Pratique explicar suas ideias de forma simples e natural'
+          ]
+        },
+        {
+          period: 'Dias 8 a 14',
+          title: 'Desenvolvendo Clareza',
+          goal: 'Estruturar começo, meio e fim, dominar o uso estratégico das pausas e conectar histórias.',
+          tasks: [
+            'Organize pequenos discursos usando o roteiro de 6 passos',
+            'Pratique pausas conscientes entre uma ideia e outra',
+            'Trabalhe a pronúncia e a articulação das palavras',
+            'Conte uma história pessoal significativa em dois minutos'
+          ]
+        },
+        {
+          period: 'Dias 15 a 21',
+          title: 'Construindo Confiança',
+          goal: 'Sair do treino individual para a interação real com pessoas de confiança, ganhando autonomia sem depender do papel.',
+          tasks: [
+            'Apresente um assunto para alguém de sua confiança',
+            'Pratique responder perguntas usando a técnica de improviso',
+            'Utilize gestos naturais que acompanhem sua mensagem',
+            'Faça uma apresentação sem ler todo o roteiro'
+          ]
+        },
+        {
+          period: 'Dias 22 a 30',
+          title: 'Colocando em Prática',
+          goal: 'Consolidar sua evolução, enfrentar exposições reais em pequenos grupos e comprovar seu progresso desde o Dia 1.',
+          tasks: [
+            'Prepare uma apresentação completa do início ao fim',
+            'Grave sua evolução em vídeo para análise construtiva',
+            'Pratique improvisação sobre temas variados',
+            'Apresente para um pequeno grupo e compare com o primeiro dia'
+          ]
+        }
+      ];
+
+      const weekButtons = document.querySelectorAll('.week-btn');
+      const weekContent = document.getElementById('week-content');
+
+      function renderWeekContent(index) {
+        if (!weekContent) return;
+        const w = weeksData[index];
+        weekContent.innerHTML = `
+          <div class="lg:col-span-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orange text-xs font-extrabold uppercase tracking-wider mb-3">
+              ${w.period}
+            </span>
+            <h3 class="font-display text-3xl sm:text-4xl uppercase text-night-950 mb-3">${w.title}</h3>
+            <p class="text-sm sm:text-base text-editorial-muted leading-relaxed mb-5">${w.goal}</p>
+            <div class="p-4 rounded-2xl bg-editorial-cream border border-editorial-border text-xs text-night-950 font-semibold">
+              Objetivo: Evolução contínua com prática diária e paciência.
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${w.tasks.map((task, idx) => `
+              <div class="p-5 rounded-2xl bg-editorial-cream border border-editorial-border flex flex-col justify-between">
+                <span class="font-display text-2xl text-brand-orange mb-2">0${idx + 1}</span>
+                <p class="text-sm font-bold text-night-950 leading-snug">${task}</p>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      weekButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          weekButtons.forEach(b => {
+            b.classList.remove('active', 'border-brand-orange', 'bg-night-950', 'text-white');
+            b.classList.add('border-editorial-border', 'bg-editorial-cream', 'text-night-950');
+            b.querySelector('span:first-child').classList.remove('text-brand-gold');
+            b.querySelector('span:first-child').classList.add('text-brand-orange');
+          });
+          btn.classList.add('active', 'border-brand-orange', 'bg-night-950', 'text-white');
+          btn.classList.remove('border-editorial-border', 'bg-editorial-cream', 'text-night-950');
+          btn.querySelector('span:first-child').classList.remove('text-brand-orange');
+          btn.querySelector('span:first-child').classList.add('text-brand-gold');
+          renderWeekContent(Number(btn.dataset.week));
+        });
+      });
+      renderWeekContent(0);
+
+      // 5. Autoavaliação Interativa
+      const checks = document.querySelectorAll('.assessment-check');
+      const scoreLabel = document.getElementById('assessment-score');
+      const scoreBar = document.getElementById('assessment-bar');
+      const feedbackEl = document.getElementById('assessment-feedback');
+      const quoteEl = document.getElementById('assessment-quote');
+
+      const assessmentStates = [
+        {
+          feedback: 'Você está no ponto ideal para começar! O e-book foi estruturado passo a passo para transformar insegurança em clareza prática.',
+          quote: '“Não espere estar completamente preparado para começar. Comece e prepare-se durante o caminho.”'
+        },
+        {
+          feedback: 'Você já deu o primeiro passo de consciência! Os Capítulos 2 e 3 vão ajudar você a destravar a timidez e a vergonha.',
+          quote: '“O primeiro passo para melhorar sua comunicação é permitir-se começar.”'
+        },
+        {
+          feedback: 'Ótima base! Com o roteiro de 6 passos e os 5 princípios de autoridade, sua fala ganhará muito mais estrutura e segurança.',
+          quote: '“Quem aprende a organizar seus pensamentos consegue transmitir suas ideias com mais clareza.”'
+        },
+        {
+          feedback: 'Você já possui bons fundamentos! O Capítulo 6 (Storytelling) e o Capítulo 7 (Improviso) vão elevar seu nível de conexão.',
+          quote: '“A confiança não exige perfeição; ela cresce com a prática.”'
+        },
+        {
+          feedback: 'Excelente evolução! O Método 30 Dias será o seu laboratório para consolidar sua autoridade e naturalidade em público.',
+          quote: '“A autoridade na comunicação nasce da clareza, do conhecimento e do respeito.”'
+        },
+        {
+          feedback: 'Parabéns pela maturidade comunicativa! Use o e-book como guia de consulta e aperfeiçoamento contínuo da sua mensagem.',
+          quote: '“Sua voz tem valor. Não permita que o medo fale mais alto do que suas ideias.”'
+        }
+      ];
+
+      checks.forEach(chk => {
+        chk.addEventListener('change', () => {
+          const count = document.querySelectorAll('.assessment-check:checked').length;
+          if (scoreLabel) scoreLabel.textContent = `${count} de 5 marcados`;
+          if (scoreBar) scoreBar.style.width = `${(count / 5) * 100}%`;
+          if (feedbackEl) feedbackEl.textContent = assessmentStates[count].feedback;
+          if (quoteEl) quoteEl.textContent = assessmentStates[count].quote;
+        });
+      });
+
+      // 6. Carrossel das 15 Frases para Destaque
+      const bookQuotes = [
+        '“A comunicação não começa quando você abre a boca, mas quando decide que sua mensagem merece ser compartilhada.”',
+        '“A confiança não exige perfeição; ela cresce com a prática.”',
+        '“Sua voz tem valor. Não permita que o medo fale mais alto do que suas ideias.”',
+        '“Quem aprende a organizar seus pensamentos consegue transmitir suas ideias com mais clareza.”',
+        '“Errar durante o aprendizado não significa fracassar. Significa que você está praticando.”',
+        '“Uma boa comunicação não depende de palavras difíceis, mas de ideias bem transmitidas.”',
+        '“Não tente impressionar todas as pessoas. Procure transmitir sua mensagem com verdade e clareza.”',
+        '“A preparação transforma insegurança em oportunidade de fazer melhor.”',
+        '“Falar bem é importante. Saber ouvir também é parte essencial da comunicação.”',
+        '“O primeiro passo para melhorar sua comunicação é permitir-se começar.”',
+        '“Não é necessário ter uma voz perfeita para transmitir uma mensagem importante.”',
+        '“A evolução acontece quando a prática se torna parte da rotina.”',
+        '“A sua história pode ser exatamente a experiência que alguém precisa ouvir.”',
+        '“A autoridade na comunicação nasce da clareza, do conhecimento e do respeito.”',
+        '“Não espere estar completamente preparado para começar. Comece e prepare-se durante o caminho.”'
+      ];
+
+      let quoteIdx = 0;
+      const quoteTextEl = document.getElementById('carousel-quote-text');
+      const quoteMetaEl = document.getElementById('carousel-quote-meta');
+      const quoteDotsEl = document.getElementById('quote-dots');
+
+      function updateQuoteCarousel() {
+        if (!quoteTextEl || !quoteMetaEl || !quoteDotsEl) return;
+        quoteTextEl.style.opacity = '0';
+        setTimeout(() => {
+          quoteTextEl.textContent = bookQuotes[quoteIdx];
+          quoteMetaEl.textContent = `Frase #${String(quoteIdx + 1).padStart(2, '0')} de 15 • Oratória Descomplicada`;
+          quoteTextEl.style.opacity = '1';
+        }, 150);
+
+        quoteDotsEl.innerHTML = bookQuotes.map((_, i) => `
+          <button type="button" aria-label="Ir para frase ${i + 1}" data-q="${i}" class="h-2 rounded-full transition-all ${
+            i === quoteIdx ? 'w-6 bg-brand-orange' : 'w-2 bg-white/25 hover:bg-white/50'
+          }"></button>
+        `).join('');
+
+        quoteDotsEl.querySelectorAll('button').forEach(dot => {
+          dot.addEventListener('click', () => {
+            quoteIdx = Number(dot.dataset.q);
+            updateQuoteCarousel();
+          });
+        });
+      }
+
+      const prevQuoteBtn = document.getElementById('prev-quote');
+      const nextQuoteBtn = document.getElementById('next-quote');
+      if (prevQuoteBtn) {
+        prevQuoteBtn.addEventListener('click', () => {
+          quoteIdx = (quoteIdx - 1 + bookQuotes.length) % bookQuotes.length;
+          updateQuoteCarousel();
+        });
+      }
+      if (nextQuoteBtn) {
+        nextQuoteBtn.addEventListener('click', () => {
+          quoteIdx = (quoteIdx + 1) % bookQuotes.length;
+          updateQuoteCarousel();
+        });
+      }
+      updateQuoteCarousel();
+
+      // 7. FAQ Acordeão
+      document.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const answer = btn.nextElementSibling;
+          const icon = btn.querySelector('.faq-icon');
+          const isOpen = !answer.classList.contains('hidden');
+
+          document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+          if (!isOpen) {
+            answer.classList.remove('hidden');
+            icon.textContent = '−';
+          }
+        });
+      });
+
+      // 8. Animação Reveal no Scroll
+      const revealElements = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
